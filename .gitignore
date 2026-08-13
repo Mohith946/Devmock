@@ -1,0 +1,23 @@
+# Root .gitignore
+
+# Dependencies
+**/node_modules/
+
+# Environment Variables & Secrets
+**/.env
+**/.env.local
+**/.env.*.local
+**/*.env
+
+# Build Output
+**/dist/
+**/build/
+
+# Logs
+**/*.log
+
+# System & IDE
+.DS_Store
+.vscode/
+.idea/
+.claude/
